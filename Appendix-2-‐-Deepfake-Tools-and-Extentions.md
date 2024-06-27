@@ -13,6 +13,7 @@
 * [Deepfake-O-Meter](https://zinc.cse.buffalo.edu/ubmdfl/deep-o-meter/landing_page): An Open Platform Integrating State-Of-The-Art Algorithms for DeepFake Image, Video, and Audio Detection
 * [Intel Deepfake Detector](https://www.intel.com/content/www/us/en/newsroom/news/intel-introduces-real-time-deepfake-detector.html#gs.bezcl9)
 * [Deepware](https://scanner.deepware.ai/): Scan & Detect Deepfake Videos
+* [DeepSafe](https://github.com/siddharthksah/DeepSafe): DeepFake Detection tools
 
 ## Extentions
 * [DeepfakeProof](https://www.duckduckgoose.ai/deepfakeproof): Real-time online deepfake detection
