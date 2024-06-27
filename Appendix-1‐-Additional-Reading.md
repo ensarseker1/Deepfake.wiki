@@ -9,3 +9,4 @@
 * Masood, M., Nawaz, M., Malik, K. M., Javed, A., Irtaza, A., & Malik, H. (2023). Deepfakes generation and detection: State-of-the-art, open challenges, countermeasures, and way forward. Applied intelligence, 53(4), 3974-4026.
 * Patil, K., Kale, S., Dhokey, J., & Gulhane, A. (2023). Deepfake detection using biological features: a survey. arXiv preprint arXiv:2301.05819.
 * Trinh, L., & Liu, Y. (2021). An examination of fairness of AI models for deepfake detection. arXiv preprint arXiv:2105.00558.
+* https://arxiv.org/pdf/2404.15955
