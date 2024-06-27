@@ -5,6 +5,7 @@
 * [Wav2Lip]( https://github.com/Rudrabha/Wav2Lip): This repository contains the codes of "A Lip Sync Expert Is All You Need for Speech to Lip Generation In the Wild", published at ACM Multimedia 2020.
 * [FaceSwap](https://whatifapp.co/)
 * [DFL-Colab](https://github.com/chervonij/DFL-Colab?tab=readme-ov-file): This project provides you IPython Notebook to use DeepFaceLab with Google Colaboratory. You can create your deepfake video even if you don’t have a powerful GPU on a desktop PC.
+* [SyncLabs](https://synclabs.so/): an app for realtime lip-sync. animate people to speak any language in any video
 
 ## Detecting Deepfake
 * [ResembleAI](https://detect.resemble.ai/): Detect deepfake audio from any source with our powerful AI Model
