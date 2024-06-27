@@ -7,3 +7,4 @@
 * https://www.researchgate.net/publication/344554345_Deepfake_video_detection_using_the_ensemble_of_neural_networks
 * https://www.understandingai.org/p/states-are-racing-ahead-of-congress
 * https://keepnetlabs.com/blog/deepfake-statistics-and-trends-about-cyber-threats-2024
+* https://formatswap.com/blog/machine-learning-tutorials/how-to-create-a-deepfake-video-using-deepfacelab/
